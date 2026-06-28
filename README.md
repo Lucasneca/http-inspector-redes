@@ -61,7 +61,7 @@ git clone https://github.com/Lucasneca/http-inspector-redes.git
 ### 2. Entrar na pasta do projeto
 
 ```bash
-cd http_inspector
+cd http-inspector-redes
 ```
 
 ### 3. Executar o servidor
